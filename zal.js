@@ -2,7 +2,7 @@
    Видео лежат под прозрачным холстом; в каждой арке стоит плоскость, которая вырезает в холсте окно. */
 (function(){function go(){var K=window.Tkan,S=document.querySelector('.enf');if(!K||!S)return;var T=THREE,st=S.querySelector('.stage'),bx=S.querySelector('.cv'),R=matchMedia('(prefers-reduced-motion:reduce)').matches,r=K.renderer(bx);if(!r)return;
 var caps=[].slice.call(S.querySelectorAll('.cap')),vb=S.querySelector('.vids'),N=caps.length,GAP=10,V=[];
-S.classList.add('live');S.style.height=(N*125+25)+'vh';
+S.classList.add('live');S.style.height=(N*85+35)+'vh';
 caps.forEach(function(c,i){var v=c.querySelector('video');vb.insertBefore(v,vb.firstChild);V.push(v);v.style.zIndex=N-i});
 var s=new T.Scene();s.fog=new T.Fog(0x0b2620,14,46);s.background=null;var cam=new T.PerspectiveCamera(36,1,.1,80);s.environment=K.env(r);
 var brass=K.brass(),pearl=new T.MeshStandardMaterial({color:0xe6e7e1,roughness:.55,envMapIntensity:.5}),W2=9.2,HH=6.4,AW=1.13,AY=2.9,rn=K.rnd(11);

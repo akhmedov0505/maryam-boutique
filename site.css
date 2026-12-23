@@ -77,3 +77,8 @@ footer{background:var(--em);color:var(--pearl);padding:80px 0 50px;border-top:1p
 @media(max-width:380px){.nh h1{font-size:56px}.tot{flex-wrap:wrap}.tot b{font-size:40px}h2{font-size:32px}.rl h2{font-size:31px}.w{width:calc(100% - 32px)}}
 @media(min-width:641px) and (max-width:1240px){.bt h1{font-size:44px}.live .cap .l,.live .cap .r{padding-left:32px;padding-right:32px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}@view-transition{navigation:none}.js [data-r]{opacity:1;transform:none}}
+/* Media refinements */
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){a:has(>img),button:has(>img){transition:box-shadow .32s ease}a:has(>img):hover,button:has(>img):hover{box-shadow:0 9px 25px #15162215}}
+ .rack img,.ck .im,.gr .im,.ab .im,.gr2 img,.tk img,.dr img,.ins video,.ins img,.f2 img,.f3 img,.ph.sm img{border-radius:50% 50% 8px 8px / 29% 29% 8px 8px}.gr img{transform:scale(1.06)}.gr a:hover img{transform:scale(1.12)}
+.pd .veshch{border-radius:46% 46% 24px 24px / 29% 29% 24px 24px}
